@@ -1,0 +1,26 @@
+.text {
+    font-size: 3.5rem;
+    text-align: center;
+    color: #fff;
+}
+
+.flex {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(15.6rem, 1fr));
+    gap: 1.3rem;
+}
+
+.p_title {
+    color: #fff;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.rodape {
+
+    font-size: 1.5rem;
+    text-align: end;
+    padding-top: 2rem;
+    color: #fff
+}

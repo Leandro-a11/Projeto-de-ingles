@@ -1,0 +1,27 @@
+html {
+    height: auto;
+    width: auto;
+    background: linear-gradient(to right, #360033, #0b8793);
+    margin: auto;
+    padding: auto;
+    font-family: 'Bebas Neue';
+
+}
+
+body {
+    height: 100%;
+}
+
+article {
+    margin: auto;
+    padding: auto;
+}
+
+li, a {
+    text-decoration: none;
+    color: #000;
+    list-style-type: none;
+    text-align: start;
+    padding: 2px;
+    margin: 0;
+}
